@@ -10,7 +10,7 @@ Currently pursuing a B.Tech. in Instrumentation and Control Engineering with a M
 
 My work brings together experimental research and practical engineering, with an emphasis on building AI systems that are reliable, accessible, and computationally efficient.
 
-Previously, I've worked on quantum machine learning at QWorld and generative AI through Infosys Springboard. I also lead AI/ML initiatives at GDG on Campus, NIT Jalandhar.
+Previously, I've worked on quantum machine learning at QWorld and generative AI through Infosys Springboard. I also Manages AI/ML initiatives at GDG on Campus, NIT Jalandhar.
 
 ## Research
 
