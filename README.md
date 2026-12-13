@@ -1,31 +1,24 @@
-![Shanmukh Datta — AI research and engineering](./assets/research-banner.svg)
+# Shanmukh Datta
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-E8EDF4?style=flat-square&logo=vercel&logoColor=334155)](https://shanmukhdatta.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8EDF4?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/shanmukh-datta-354859343/)
-[![Gmail](https://img.shields.io/badge/Gmail-E8EDF4?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shanmukhadattaboda069@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-datta-354859343/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292e?style=flat-square&logo=vercel&logoColor=white)](https://shanmukhdatta.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shanmukhadattaboda069@gmail.com)
 
-I'm an undergraduate researcher and engineer at **NIT Jalandhar**, pursuing a B.Tech. in Instrumentation and Control Engineering with a Minor in Artificial Intelligence.
+I'm an undergraduate researcher interested in efficient machine learning, trustworthy AI systems, and applied AI engineering.
 
-I'm interested in making AI systems more reliable, computationally efficient, and accessible. My work combines experimental machine learning, model evaluation, and practical AI engineering.
+Currently pursuing a B.Tech. in Instrumentation and Control Engineering with a Minor in Artificial Intelligence at NIT Jalandhar.
+
+My work brings together experimental research and practical engineering, with an emphasis on building AI systems that are reliable, accessible, and computationally efficient.
+
+Previously, I've worked on quantum machine learning at QWorld and generative AI through Infosys Springboard. I also lead AI/ML initiatives at GDG on Campus, NIT Jalandhar.
 
 ## Research
 
-| Focus area | Current work |
-| :--- | :--- |
-| **Multilingual AI** | DRAVYA — studying cultural reliability, hallucinations, and cross-lingual disparities in Dravidian languages. |
-| **Trustworthy AI agents** | AURA — exploring evidence-gated task verification, uncertainty-aware reasoning, and reliable autonomous systems. |
-| **Data-centric machine learning** | COMPASS — investigating synthetic data selection and its downstream utility in medical image classification. |
+My research interests span efficient machine learning, multilingual language models, reliable autonomous agents, and data-centric AI. I'm particularly interested in model evaluation, resource-efficient inference, and on-device intelligence.
 
-I'm also exploring efficient LLM inference, on-device AI, and resource-conscious model deployment.
-
-## Experience & community
-
-Previously, I worked on quantum machine learning as a **QWorld QIntern** and generative AI during my **Infosys Springboard** internship. I was selected for **Amazon ML Summer School 2026**.
-
-Beyond research, I lead AI/ML initiatives at GDG on Campus, NIT Jalandhar, and contribute to open-source AI tooling.
+For research, projects, and more about my work: [shanmukhdatta.vercel.app](https://shanmukhdatta.vercel.app)
 
 ---
 
-I’m open to research collaborations, conversations about machine learning, and building useful AI systems.
-
+**Find me:**  
 [Portfolio](https://shanmukhdatta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shanmukh-datta-354859343/) · [Email](mailto:shanmukhadattaboda069@gmail.com)
