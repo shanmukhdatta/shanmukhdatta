@@ -1,56 +1,31 @@
-<h1 align="center">Hey there 👋, I'm Datta</h1>
-<h3 align="center">AI & Instrumentation Engineering Student @ NIT Jalandhar</h3>
+![Shanmukh Datta — AI research and engineering](./assets/research-banner.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=500&lines=Deep+Learning+%7C+Generative+AI+%7C+NLP;Building+real-world+AI+%2F+ML+systems;Full-Stack+Dev+%7C+MERN+Stack;Competitive+Programmer" alt="Typing SVG" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-E8EDF4?style=flat-square&logo=vercel&logoColor=334155)](https://shanmukhdatta.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E8EDF4?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/shanmukh-datta-354859343/)
+[![Gmail](https://img.shields.io/badge/Gmail-E8EDF4?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shanmukhadattaboda069@gmail.com)
 
----
+I'm an undergraduate researcher and engineer at **NIT Jalandhar**, pursuing a B.Tech. in Instrumentation and Control Engineering with a Minor in Artificial Intelligence.
 
-### 🧠 Who am I?
+I'm interested in making AI systems more reliable, computationally efficient, and accessible. My work combines experimental machine learning, model evaluation, and practical AI engineering.
 
-> *"I don't just study AI — I build with it."*
+## Research
 
-B.Tech student at NIT Jalandhar obsessed with making AI do useful, weird, and impactful things.  
-Currently deep in **Generative AI, Diffusion Models, Agentic AI & MCP** — the kind of stuff that feels like sci-fi until you run it locally.  
-I compete, I build, I lead teams, and I occasionally sleep.
+| Focus area | Current work |
+| :--- | :--- |
+| **Multilingual AI** | DRAVYA — studying cultural reliability, hallucinations, and cross-lingual disparities in Dravidian languages. |
+| **Trustworthy AI agents** | AURA — exploring evidence-gated task verification, uncertainty-aware reasoning, and reliable autonomous systems. |
+| **Data-centric machine learning** | COMPASS — investigating synthetic data selection and its downstream utility in medical image classification. |
 
----
+I'm also exploring efficient LLM inference, on-device AI, and resource-conscious model deployment.
 
-### 🌌 What I'm into right now
+## Experience & community
 
-- 🤖 Building AI agents that actually *do* things, not just chat
-- 🎨 Generating synthetic datasets with Stable Diffusion for real ML problems
-- 🧩 Connecting models, tools & APIs into full agentic pipelines
-- 💻 Full-stack when needed — MERN stack, Flask, whatever ships it
+Previously, I worked on quantum machine learning as a **QWorld QIntern** and generative AI during my **Infosys Springboard** internship. I was selected for **Amazon ML Summer School 2026**.
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shanmukhdatta&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanmukhdatta&layout=compact&theme=tokyonight" height="150"/>
-</p>
+Beyond research, I lead AI/ML initiatives at GDG on Campus, NIT Jalandhar, and contribute to open-source AI tooling.
 
 ---
 
-### 📫 Find me
+I’m open to research collaborations, conversations about machine learning, and building useful AI systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukh-datta-354859343/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shanmukhadattaboda069@gmail.com)
-
-<!--
-**shanmukhdatta/shanmukhdatta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://shanmukhdatta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shanmukh-datta-354859343/) · [Email](mailto:shanmukhadattaboda069@gmail.com)
